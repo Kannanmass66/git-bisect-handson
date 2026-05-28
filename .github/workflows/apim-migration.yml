@@ -1,0 +1,24 @@
+name: APIM Test Workflow
+
+on:
+  workflow_dispatch:
+
+jobs:
+  apim-test:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout Code
+        uses: actions/checkout@v4
+
+      - name: Print Branch Name
+        run: echo "Running from branch ${{ github.ref_name }}"
+
+      - name: Validate Output File
+        run: |
+          echo "Checking generated files..."
+          ls -la
+
+      - name: Dummy APIM Step
+        run: |
+          echo "APIM migration test successful"
