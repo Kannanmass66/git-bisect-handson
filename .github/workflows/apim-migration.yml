@@ -1,4 +1,4 @@
-name: APIM Test Workflow
+name: APIM Test Workflow sample
 
 on:
   workflow_dispatch:
